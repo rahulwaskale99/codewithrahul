@@ -15,7 +15,7 @@ I spend most of my time with Java and Spring Boot. I enjoy working through the p
 
 ### Projects I've built
 
-- [DevMind AI](https://github.com/rahulwaskale99/devmind-ai) — I built this engineering knowledge assistant so developers can ask questions across their own technical documents and get answers with source citations. Java 21, Spring Boot, RAG, pgvector, PostgreSQL, JWT, and asynchronous ingestion.
+- [DevMind AI / WASKEL](https://github.com/rahulwaskale99/devmind-ai) — I built this for developers who need cited answers from their own engineering documents and source-linked architecture analysis for Java/Spring repositories. It includes five graph views and optional Docker-isolated baseline/candidate replay. Java 21, Spring Boot, JavaParser, PostgreSQL/pgvector, Docker and D3.js.
 - [rate-limiter](https://github.com/rahulwaskale99/rate-limiter) — Java rate-limiting algorithms and concurrency.
 - [log-analyzer](https://github.com/rahulwaskale99/log-analyzer) — A CLI tool for finding patterns and error bursts in application logs.
 - [expense-tracker-api](https://github.com/rahulwaskale99/expense-tracker-api) — Spring Boot REST API with filtering and monthly expense summaries.

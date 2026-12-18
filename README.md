@@ -6,6 +6,7 @@ I’m a software engineer and creative developer. I build tools to help people u
 
 ## Things I've made
 
+- **[Stressframe](https://github.com/rahulwaskale99/stressframe)** runs one browser flow under six conditions. [See why the same checkout charges twice](https://rahulwaskale99.github.io/stressframe/#0/double/4/compare).
 - **[RepoScope](https://github.com/rahulwaskale99/reposcope)** maps a GitHub pull request as a 3D city. [Explore the demo](https://rahulwaskale99.github.io/reposcope/?demo=pr).
 - **[OmniSphere](https://github.com/rahulwaskale99/omnisphere)** takes you from an orbiting Earth to the anatomy of living things. [Open the atlas](https://rahulwaskale99.github.io/omnisphere/).
 - **[Reunion](https://github.com/rahulwaskale99/reunion)** uses on-device pose matching so friends can recreate an old photo together. [Try the studio](https://rahulwaskale99.github.io/reunion/).
@@ -24,12 +25,12 @@ I’m a software engineer and creative developer. I build tools to help people u
 
 - **Web and creative coding** · TypeScript, JavaScript, React, WebGL, Three.js, WebRTC, MediaPipe
 - **AI and search** · Spring AI, pgvector, retrieval-augmented generation
-- **Backend languages:** Java, SQL
-- **Backend:** Spring Boot, Spring Security, Spring Data JPA, Hibernate, REST APIs, Microservices
-- **Messaging & caching:** Kafka, Redis
-- **Databases:** PostgreSQL, MySQL, Oracle
-- **Cloud & delivery:** AWS, Docker, Kubernetes, Jenkins, Terraform
-- **Testing & tools:** JUnit, Mockito, Postman, Git
+- **Backend languages** · Java, SQL
+- **Backend** · Spring Boot, Spring Security, Spring Data JPA, Hibernate, REST APIs, Microservices
+- **Messaging & caching** · Kafka, Redis
+- **Databases** · PostgreSQL, MySQL, Oracle
+- **Cloud & delivery** · AWS, Docker, Kubernetes, Jenkins, Terraform
+- **Testing & tools** · JUnit, Mockito, Postman, Git
 
 ## What I care about
 
